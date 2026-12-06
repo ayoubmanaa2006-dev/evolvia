@@ -1,0 +1,655 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0B1020;
+    color: #F5F7FA;
+    font-family: Arial, sans-serif;
+}
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 40px;
+    background: linear-gradient(to right, #0B1020, #241044);
+}
+
+#header-texte {
+    width: 55%;
+}
+
+#header-image {
+    width: 40%;
+}
+
+#logo {
+    display: block;
+    width: 250px;
+    max-width: 100%;
+    margin-bottom: 25px;
+}
+
+#header-texte h1 {
+    font-size: 42px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+#header-texte p {
+    font-size: 18px;
+    color: #AAB2C8;
+    line-height: 1.8;
+}
+
+#header-image img {
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 0 25px #9333EA44;
+}
+.etiquette {
+    display: inline-block;
+    color: #FB7185;
+    background-color: #FB718522;
+    border: 1px solid #FB7185;
+    border-radius: 20px;
+    padding: 8px 18px;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+nav {
+    background-color: #171D32;
+    padding: 20px;
+    border-bottom: 2px solid #3DD9EB;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    list-style-type: none;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 12px 20px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #3DD9EB;
+    color: #0B1020;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+main {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 50px 40px;
+}
+
+#contenu-principal {
+    flex: 3;
+    min-width: 0;
+}
+#presentation h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    border-left: 5px solid #FB7185;
+    padding-left: 15px;
+}
+
+#presentation > p {
+    font-size: 18px;
+    color: #AAB2C8;
+    line-height: 1.8;
+    text-align: justify;
+    margin-bottom: 30px;
+}
+.technologies {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.technologies article {
+    background-color: #171D32;
+    border: 1px solid #303A54;
+    border-radius: 15px;
+    padding: 30px;
+    transition: 0.3s;
+}
+.technologies span {
+    font-size: 40px;
+    font-weight: bold;
+    color: #B57BFF;
+    text-shadow: 0 0 8px #A855F7,
+                 0 0 16px #9333EA,
+                 0 0 24px #7E22CE;
+}
+
+.technologies h3 {
+    font-size: 24px;
+    color: #FB7185;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+.technologies p {
+    color: #D1D5E5;
+    font-size: 18px;
+    line-height: 1.8;
+    text-align: justify;
+    margin-bottom: 15px;
+}
+.technologies article:hover {
+    transform: translateY(-5px);
+    border-color: #FB7185;
+    box-shadow: 0 0 20px #FB718533;
+}
+#metiers {
+    margin-top: 60px;
+}
+
+#metiers h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    border-left: 5px solid #FB7185;
+    padding-left: 15px;
+}
+
+#metiers > p {
+    font-size: 18px;
+    color: #AAB2C8;
+    line-height: 1.8;
+    text-align: justify;
+    margin-bottom: 30px;
+}
+.liste-metiers {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.fiche-metier {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background-color: #171D32;
+    padding: 25px;
+    border: 1px solid #303A54;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+.fiche-metier img {
+    width: 32%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.description-metier {
+    flex: 1;
+    min-width: 0;
+}
+.description-metier span {
+    color: #B57BFF;
+    font-weight: bold;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+.description-metier h3 {
+    font-size: 26px;
+    color: #FB7185;
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+.description-metier p {
+    font-size: 17px;
+    font-weight: 500;
+    color: #D1D5E5;
+    line-height: 1.8;
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+.description-metier h4 {
+    font-size: 16px;
+    margin-bottom: 12px;
+    color: white;
+}
+.outils {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    list-style-type: none;
+}
+
+.outils li {
+    background-color: #FB718522;
+    color: #FB7185;
+    border: 1px solid #FB7185;
+    border-radius: 8px;
+    padding: 6px 12px;
+    font-size: 14px;
+}
+.fiche-metier:hover {
+    transform: translateY(-5px);
+    border-color: #FB7185;
+    box-shadow: 0 0 20px #FB718533;
+}
+aside {
+    flex: 1.3;
+    min-width: 0;
+    background-color: #171D32;
+    border: 1px solid #303A54;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 0 20px #9333EA22;
+    position: sticky;
+    top: 20px;
+}
+aside iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: none;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+aside h2 {
+    font-size: 24px;
+    color: #FB7185;
+    margin-bottom: 25px;
+}
+
+aside h3 {
+    font-size: 20px;
+    color: #B57BFF;
+    margin-bottom: 15px;
+}
+
+aside p {
+    font-size: 16px;
+    color: #D1D5E5;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+aside hr {
+    border: none;
+    border-top: 1px solid #303A54;
+    margin: 25px 0;
+}
+aside a {
+    display: block;
+    background-color: #FB718522;
+    color: #FB7185;
+    border: 1px solid #FB7185;
+    border-radius: 8px;
+    padding: 12px;
+    text-decoration: none;
+    text-align: center;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+aside a:hover {
+    background-color: #FB7185;
+    color: #0B1020;
+    box-shadow: 0 0 15px #FB718555;
+}
+
+footer {
+    background-color: #101426;
+    border-top: 3px solid #B57BFF;
+    padding: 40px;
+}
+
+#footer-contenu {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+#footer-contenu > div {
+    flex: 1;
+}
+
+#footer-identite img {
+    width: 220px;
+    max-width: 100%;
+    margin-bottom: 15px;
+}
+
+#footer-identite p {
+    color: #AAB2C8;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+#footer-contenu h3 {
+    font-size: 20px;
+    color: #B57BFF;
+    margin-bottom: 20px;
+    text-shadow: 0 0 8px #9333EA;
+}
+
+footer ul {
+    list-style-type: none;
+}
+
+footer li {
+    margin-bottom: 12px;
+}
+
+footer a {
+    color: #AAB2C8;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+footer a:hover {
+    color: #3DD9EB;
+    text-shadow: 0 0 8px #3DD9EB;
+}
+
+#footer-bas {
+    border-top: 1px solid #303A54;
+    padding-top: 25px;
+    text-align: center;
+    color: #AAB2C8;
+    font-size: 14px;
+    line-height: 1.8;
+}
+@media (max-width: 1024px) {
+
+    header {
+        padding: 30px;
+        gap: 25px;
+    }
+
+    #header-texte h1 {
+        font-size: 34px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    main {
+        padding: 30px;
+        flex-direction: column;
+    }
+
+    #contenu-principal,
+    aside {
+        width: 100%;
+    }
+
+    aside {
+        position: static;
+    }
+}
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px;
+    }
+
+    #header-texte,
+    #header-image {
+        width: 100%;
+    }
+
+    #logo {
+        width: 220px;
+        margin: 0 auto 25px;
+    }
+
+    #header-texte h1 {
+        font-size: 28px;
+    }
+
+    #header-texte p {
+        font-size: 16px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    main {
+        padding: 25px 15px;
+    }
+
+    .technologies article {
+        padding: 20px;
+    }
+
+    .fiche-metier {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .fiche-metier img {
+        width: 100%;
+        height: 230px;
+    }
+
+    .description-metier {
+        width: 100%;
+    }
+
+    #footer-contenu {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    footer {
+        padding: 30px 20px;
+    }
+}
+@keyframes lumiere {
+    0%, 100% {
+        filter: drop-shadow(0 0 3px #9333EA);
+    }
+
+    50% {
+        filter: drop-shadow(0 0 12px #3DD9EB);
+    }
+}
+
+#logo {
+    animation: lumiere 3s ease-in-out infinite;
+}
+
+/* Couleurs de la page Transformation */
+
+.transformation .etiquette,
+.transformation .outils li {
+    color: #B57BFF;
+    background-color: #B57BFF22;
+    border-color: #B57BFF;
+}
+
+.transformation #presentation h2,
+.transformation #metiers h2 {
+    border-left-color: #B57BFF;
+}
+
+.transformation .technologies h3,
+.transformation .description-metier h3,
+.transformation aside h2 {
+    color: #B57BFF;
+}
+
+.transformation .technologies article:hover,
+.transformation .fiche-metier:hover {
+    border-color: #B57BFF;
+    box-shadow: 0 0 20px #B57BFF55;
+}
+
+.transformation aside a {
+    background-color: #B57BFF22;
+    color: #B57BFF;
+    border-color: #B57BFF;
+}
+
+.transformation aside a:hover {
+    background-color: #B57BFF;
+    color: #0B1020;
+    box-shadow: 0 0 15px #B57BFF55;
+}
+#competences {
+    margin-top: 60px;
+}
+
+#competences h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    border-left: 5px solid #B57BFF;
+    padding-left: 15px;
+}
+
+#competences > p {
+    font-size: 18px;
+    color: #AAB2C8;
+    line-height: 1.8;
+    text-align: justify;
+    margin-bottom: 30px;
+}
+.liste-competences {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.carte-competence {
+    width: 31%;
+    background-color: #171D32;
+    border: 1px solid #44336B;
+    border-radius: 15px;
+    padding: 25px;
+    transition: 0.3s;
+}
+.carte-competence span {
+    font-size: 36px;
+    font-weight: bold;
+    color: #B57BFF;
+    text-shadow: 0 0 8px #A855F7,
+                 0 0 16px #9333EA,
+                 0 0 24px #7E22CE;
+}
+.carte-competence h3 {
+    font-size: 21px;
+    color: #B57BFF;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.carte-competence p {
+    font-size: 16px;
+    color: #D1D5E5;
+    line-height: 1.8;
+    font-weight: 500;
+}
+.carte-competence:hover {
+    transform: translateY(-8px);
+    border-color: #B57BFF;
+    box-shadow: 0 0 25px #9333EA55;
+}
+@media (max-width: 1024px) {
+    .carte-competence {
+        width: 48%;
+    }
+}
+
+@media (max-width: 768px) {
+    .carte-competence {
+        width: 100%;
+    }
+}
+
+/* Couleurs de la page Emergence */
+
+.emergence .etiquette,
+.emergence .outils li {
+    color: #3DD9EB;
+    background-color: #3DD9EB22;
+    border-color: #3DD9EB;
+}
+
+.emergence #presentation h2,
+.emergence #metiers h2,
+.emergence #competences h2 {
+    border-left-color: #3DD9EB;
+}
+
+.emergence .technologies h3,
+.emergence .description-metier h3,
+.emergence .carte-competence h3,
+.emergence aside h2 {
+    color: #3DD9EB;
+}
+
+.emergence .technologies article:hover,
+.emergence .fiche-metier:hover,
+.emergence .carte-competence:hover {
+    border-color: #3DD9EB;
+    box-shadow: 0 0 20px #3DD9EB55;
+}
+
+.emergence aside a {
+    background-color: #3DD9EB22;
+    color: #3DD9EB;
+    border-color: #3DD9EB;
+}
+
+.emergence aside a:hover {
+    background-color: #3DD9EB;
+    color: #0B1020;
+    box-shadow: 0 0 15px #3DD9EB55;
+}
+
+.emergence .technologies span,
+.emergence .carte-competence span {
+    color: #3DD9EB;
+    text-shadow: 0 0 8px #3DD9EB,
+                 0 0 16px #0891B2,
+                 0 0 24px #0E7490;
+}
+.emergence .description-metier span {
+    color: #3DD9EB;
+    text-shadow: 0 0 8px #3DD9EB55;
+}
+.emergence .carte-competence {
+    border-color: #285665;
+}
+
+.emergence .carte-competence:hover {
+    border-color: #3DD9EB;
+    box-shadow: 0 0 25px #3DD9EB55;
+}
+.emergence aside h3 {
+    color: #3DD9EB;
+}
